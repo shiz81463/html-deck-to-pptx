@@ -1,0 +1,28 @@
+{
+  "name": "html-deck-to-pptx",
+  "version": "1.0.0",
+  "description": "Convert a custom-designed HTML presentation into a truly editable PPTX with real text layers, embedded images, and font preservation.",
+  "type": "module",
+  "scripts": {
+    "convert": "node scripts/convert.mjs",
+    "setup": "bash scripts/setup.sh"
+  },
+  "dependencies": {
+    "dom-to-pptx": "^0.3.0",
+    "puppeteer": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "html",
+    "pptx",
+    "powerpoint",
+    "presentation",
+    "puppeteer",
+    "dom-to-pptx",
+    "pdf-to-pptx",
+    "deck"
+  ]
+}
